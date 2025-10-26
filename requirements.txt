@@ -1,0 +1,11 @@
+ccxt
+python-dotenv
+numpy
+scipy
+matplotlib
+jupyter
+ipykernel
+pandas
+requests
+py_vollib
+plotly
